@@ -1,6 +1,7 @@
 packages:
   - packages/*
   - storybook-docs
+  - apps/*
 
 onlyBuiltDependencies:
   - cypress
